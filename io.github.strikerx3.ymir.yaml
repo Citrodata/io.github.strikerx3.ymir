@@ -1,9 +1,9 @@
 app-id: io.github.strikerx3.ymir
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
-  - org.freedesktop.Sdk.Extension.llvm21
+  - org.freedesktop.Sdk.Extension.llvm23
 command: ymir-sdl3
 rename-icon: ymir
 finish-args:
@@ -38,8 +38,8 @@ modules:
   - name: date
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -53,8 +53,8 @@ modules:
   - name: rtmidi
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -75,8 +75,8 @@ modules:
   - name: tomlplusplus
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -89,8 +89,8 @@ modules:
   - name: Catch2
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     builddir: true
     config-opts:
       - -D CMAKE_C_COMPILER=clang
@@ -104,8 +104,8 @@ modules:
   - name: curl
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -119,8 +119,8 @@ modules:
   - name: semver
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -133,8 +133,8 @@ modules:
   - name: json
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -147,8 +147,8 @@ modules:
   - name: ngtcp2
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -156,13 +156,13 @@ modules:
     sources:
       - type: git
         url: https://github.com/ngtcp2/ngtcp2.git
-        tag: v1.25.0
-        commit: f9e9ff01ad2c8116bc09de4f644b0028a61486a6
+        tag: v1.26.0
+        commit: 6a22a4d7a111f6b52391910e40ad3681a09cfb9c
   - name: nghttp3
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -170,13 +170,13 @@ modules:
     sources:
       - type: git
         url: https://github.com/ngtcp2/nghttp3.git
-        tag: v1.18.0
-        commit: dbfc24286138cb0b6490160e7ca87fe1ce6722a0
+        tag: v1.19.0
+        commit: dc83309ca5fd2beb91cc5c030a2d30525e9f2a00
   - name: zstd
     buildsystem: simple
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -194,8 +194,8 @@ modules:
   - name: miniz
     buildsystem: cmake
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -208,8 +208,8 @@ modules:
   - name: ymir
     buildsystem: cmake-ninja
     build-options:
-      append-path: /usr/lib/sdk/llvm21/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
+      append-path: /usr/lib/sdk/llvm23/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm23/lib
     config-opts:
       - -D CMAKE_C_COMPILER=clang
       - -D CMAKE_CXX_COMPILER=clang++
@@ -245,8 +245,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/StrikerX3/Ymir.git
-        tag: v0.4.1
-        commit: d49c0868cf9998d279394498ad0cd0efbd102ccb
+        tag: v0.4.2
+        commit: aadfd12f5d89e03e663c7332c664738318180059
         x-checker-data:
           type: json
           url: https://api.github.com/repos/StrikerX3/ymir/releases/latest
